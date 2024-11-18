@@ -1,8 +1,8 @@
 # Motiro (Moti) Data Processing Overview
 
 Two raw files contain Motiro standard Motivational survey respondent data (aka "Moti"):
-answers-staff.csv
-answers-volunteers.csv
+> * answers-staff.csv
+> * answers-volunteers.csv
 
 Both data files contain non-Latin scripts so they are first opened and saved in Notepad as a txt file in UTF-8 format. CSV Files are corrupted when opened in Excel as per default.
 
