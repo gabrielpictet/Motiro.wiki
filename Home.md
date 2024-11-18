@@ -13,4 +13,4 @@ DataPrep created three types of dataframes:
 > * Countries where one row is a country - i.e a National Society
 
 
-![Moti data processing](https://github.com/user-attachments/assets/1d3a80c1-4dd6-479d-9e06-ea49fb727f84)
+![Moti data processing](https://github.com/user-attachments/assets/54dda9c5-4e1d-4105-ae6c-86b0b98374b8)
