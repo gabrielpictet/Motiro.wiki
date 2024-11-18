@@ -1,4 +1,6 @@
-# Motiro (Moti) Data Processing Overview
+# Motiro (Moti) Data Processing
+
+## Overview
 
 Two csv files contain Motiro standard Motivational survey (aka "Moti") respondent answers:
 > * answers-staff.csv
@@ -15,5 +17,6 @@ DataPrep.jpynb creates three dataframes:
 > * Teams.csv or Teams.txt where one row is a Team of respondents
 > * Countries where one row is a country - i.e a National Society
 
+## Data preparation
 
-![Moti data processing](https://github.com/user-attachments/assets/54dda9c5-4e1d-4105-ae6c-86b0b98374b8)
+![Moti data processing](https://github.com/user-attachments/assets/bc56051d-5209-43ff-aa45-ff3ae61dc824)
