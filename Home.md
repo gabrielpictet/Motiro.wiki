@@ -48,8 +48,25 @@ This is the most granular level, where one observation (one row in the dataframe
 Code for individual analysis can be found in Individuals.jpynb which reads Individual.csv as input (see above)
 Individuals.jpynb can be run cell-by cell to create the desired graphs
 
-Correlation heatmaps between two variables - user is prompted to choose x and y variables
+Heatmaps between two variables - user is prompted to choose x and y variables
 ![image](https://github.com/user-attachments/assets/05494db0-c847-4c6f-9f66-a9e36ccd04aa)
+
+Combined heatmaps comparing staff and volunteers
+![image](https://github.com/user-attachments/assets/6be95489-46a8-4183-a494-f7eb94c51976)
+
+Combined heatmaps between four variables
+![image](https://github.com/user-attachments/assets/e5e4fb67-5511-4f2d-b315-a2786b42f913)
+
+Correlation matrix with all variables
+![image](https://github.com/user-attachments/assets/bbfcd381-5ac2-47eb-b70d-f03144504f6b)
+
+Correlation matrix with selected variables
+![image](https://github.com/user-attachments/assets/560ac487-d787-45db-b3c2-ab51372ca981)
+
+Box and whisker plots to compare country scores - select countries to compare
+![image](https://github.com/user-attachments/assets/131b1e68-4f1c-444e-aa4e-2d616baab470)
+
+
 
 
 ## Team level analysis
