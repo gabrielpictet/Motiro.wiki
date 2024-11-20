@@ -33,4 +33,4 @@ DataPreparation.jpynb creates three dataframes:
 
 ## Data preparation
 
-
+![Moti data processing](https://github.com/user-attachments/assets/18ee3759-a706-4748-a617-f26ac1a2280b)
