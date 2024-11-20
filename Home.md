@@ -49,6 +49,9 @@ DataDescription.jpynb
 
 ![image](https://github.com/user-attachments/assets/ac87c630-067b-4062-9278-9f6e953356f1)
 
+## Distribution of respondents by position and IFRC Region
+![image](https://github.com/user-attachments/assets/14d2d2ef-ed09-47b4-83e6-10dad7d08175)
+
 
 # Data analysis
 
