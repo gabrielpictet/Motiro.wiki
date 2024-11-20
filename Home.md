@@ -38,6 +38,18 @@ DataPreparation.jpynb creates three dataframes:
 
 ![Moti data processing](https://github.com/user-attachments/assets/18ee3759-a706-4748-a617-f26ac1a2280b)
 
+# Data description
+An overview of the most current dataset is provided by running DataDescription.jpynb
+DataDescription.jpynb
+> * reads individual.csv
+> * can be run cell-by cell to create the desired graphs
+> * creates the following graphs (sample)
+
+## Distribution of respondents by position and country
+
+![image](https://github.com/user-attachments/assets/ac87c630-067b-4062-9278-9f6e953356f1)
+
+
 # Data analysis
 
 Moti survey data can be analyzed at three level: individual, team and country.
