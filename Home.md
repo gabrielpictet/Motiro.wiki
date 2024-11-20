@@ -9,10 +9,13 @@ Two csv files contain Motiro standard Motivational survey (aka "Moti") responden
 > * answers-volunteers.csv
 
 Age and sex columns are blank to preserve anonymity of data
+
 Column names are the Moti survey questions e.g. "I feel I can be myself at work"
+
 Answers are strings - they are the literal statements selected by the respondents, e.g. "fully agree"
 
 Both data files contain non-Latin scripts so they are first opened and saved in Notepad as a txt file in UTF-8 format. CSV Files are corrupted when opened in Excel as per default in Windows Explorer.
+
 Raw files should have no invalid or missing values (except for sex and age)
 
 ### Prepare dataframes for analysis
