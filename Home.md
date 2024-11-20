@@ -37,3 +37,21 @@ DataPreparation.jpynb creates three dataframes:
 ## Data preparation
 
 ![Moti data processing](https://github.com/user-attachments/assets/18ee3759-a706-4748-a617-f26ac1a2280b)
+
+# Data analysis
+
+Moti survey data can be analyzed at three level: individual, team and country.
+
+## Individual-level analysis
+
+This is the most granular level, where one observation (one row in the dataframe) is an individual respondent
+Code for individual analysis can be found in Individuals.jpynb which reads Individual.csv as input (see above)
+Individuals.jpynb can be run cell-by cell to create the desired graphs
+
+Correlation heatmaps between two variables - user is prompted to choose x and y variables
+![image](https://github.com/user-attachments/assets/05494db0-c847-4c6f-9f66-a9e36ccd04aa)
+
+
+## Team level analysis
+
+## Country level analysis
