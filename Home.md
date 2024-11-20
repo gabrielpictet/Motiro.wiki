@@ -41,7 +41,7 @@ DataPreparation.jpynb creates three dataframes:
 # Data description
 An overview of the most current dataset is provided by running DataDescription.jpynb
 DataDescription.jpynb
-> * reads individual.csv
+> * reads Individual.csv
 > * can be run cell-by cell to create the desired graphs
 > * creates the following graphs (sample)
 
@@ -104,5 +104,57 @@ Individuals.jpynb can be run cell-by cell to create the desired graphs
 
 
 ## Team level analysis
+Use Teams.jpynb to compare different teams and correlations at team level
+Teams.jpynb
+> * reads Team.csv
+> * can be run cell-by cell to create the desired graphs
+> * creates the following graphs (sample)
+
+### Scatter plots - one bubble is one team
+![image](https://github.com/user-attachments/assets/22acdc2f-1036-4d02-a17c-8bb201e10bde)
+![image](https://github.com/user-attachments/assets/d2ad1629-270c-4892-a0d7-a19a0505923b)
+
+### Combined scatter plots
+![image](https://github.com/user-attachments/assets/70183c93-c08d-423b-987e-15f492d97abc)
+
+### Box and whisker plots
+![image](https://github.com/user-attachments/assets/2f853175-f5a4-4dec-880e-62f4d3bc2591)
+
 
 ## Country level analysis
+The following notebooks create the graphs and tables for country reports:
+> * Ukraine.jpynb
+> * Lebanon.jpynb
+> * Switzerland.jpynb
+> * Honduras.jpynb
+> * Mexico.jpynb
+> * etc.
+
+The country report notebooks
+> * read Individual.csv
+> * filter for the relevant country - 'Country'
+> * allocate teams to circles e.g. regions, branches
+> * drop invalid ballots based on user communication
+> * creates a country dataframe, e.g. URC_ALL.csv for cleaned Ukraine data
+> * creates relevant graphs and tabulations for country report in doc or slide format
+
+Sample output
+
+### Combined violin plot comparing country with others - for pasting in A4 layout format
+![image](https://github.com/user-attachments/assets/daf05abd-83b0-4193-9d1f-9d2b4db9930b)
+
+### Combined violin plot comparing country with others - for pasting in slide
+![image](https://github.com/user-attachments/assets/5e8a40c1-2f9b-4f53-bfbd-c7ba72341cca)
+
+### Comparisons between circles
+![image](https://github.com/user-attachments/assets/4ceb56fa-37f5-4150-a624-3b27a8aa753c)
+
+### Country-specific heatmaps
+![image](https://github.com/user-attachments/assets/6ec5498d-3c1a-43dc-a715-f44f4282867b)
+![image](https://github.com/user-attachments/assets/bf8dd6b0-81c2-4b33-bfa6-726a3a6d43e6)
+
+### Country-specific correlations
+![image](https://github.com/user-attachments/assets/502ddf75-3fa3-4491-afcd-98341592cfae)
+![image](https://github.com/user-attachments/assets/1cd650b8-2107-4db6-bed8-afe09cee862e)
+
+
