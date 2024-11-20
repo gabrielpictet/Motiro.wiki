@@ -15,11 +15,11 @@ Both data files contain non-Latin scripts so they are first opened and saved in 
 Run DataPreparation.jpynb to create dataframes for analysis
 
 DataPreparation.jpynb
-* > replaces strings by integers, e.g. "_fully agrees_" becomes _5_
-* > changes the column name to a one word variable
-* > computes the scores for each individual
-* > assigns countries (NS) and regions based on 'Team Name' via Team_Country_Region.py
-* > computes mean and median scores for teams and countries
+> * replaces strings by integers, e.g. "_fully agrees_" becomes _5_
+> * changes the column name to a one word variable
+> * computes the scores for each individual
+> * assigns countries (NS) and regions based on 'Team Name' via Team_Country_Region.py
+> * computes mean and median scores for teams and countries
 
 DataPreparation.jpynb creates three dataframes:
 > * Individual.csv where one row is one survey respondent
@@ -28,4 +28,4 @@ DataPreparation.jpynb creates three dataframes:
 
 ## Data preparation
 
-![Moti data processing](https://github.com/user-attachments/assets/bc56051d-5209-43ff-aa45-ff3ae61dc824)
+
