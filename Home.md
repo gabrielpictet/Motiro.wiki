@@ -45,28 +45,47 @@ Moti survey data can be analyzed at three level: individual, team and country.
 ## Individual-level analysis
 
 This is the most granular level, where one observation (one row in the dataframe) is an individual respondent
-Code for individual analysis can be found in Individuals.jpynb which reads Individual.csv as input (see above)
-Individuals.jpynb can be run cell-by cell to create the desired graphs
+Code for individual analysis can be found in Individual.jpynb which reads Individual.csv as input (see above)
+Individual.jpynb can be run cell-by cell to create the desired graphs
 
-Heatmaps between two variables - user is prompted to choose x and y variables
+### Heatmaps between two variables - user is prompted to choose x and y variables
 ![image](https://github.com/user-attachments/assets/05494db0-c847-4c6f-9f66-a9e36ccd04aa)
 
-Combined heatmaps comparing staff and volunteers
+### Combined heatmaps comparing staff and volunteers
 ![image](https://github.com/user-attachments/assets/6be95489-46a8-4183-a494-f7eb94c51976)
 
-Combined heatmaps between four variables
+### Combined heatmaps between four variables
 ![image](https://github.com/user-attachments/assets/e5e4fb67-5511-4f2d-b315-a2786b42f913)
 
-Correlation matrix with all variables
+### Correlation matrix with all variables
 ![image](https://github.com/user-attachments/assets/bbfcd381-5ac2-47eb-b70d-f03144504f6b)
 
-Correlation matrix with selected variables
-![image](https://github.com/user-attachments/assets/560ac487-d787-45db-b3c2-ab51372ca981)
+### Correlation matrix with selected variables
+![image](https://github.com/user-attachments/assets/8dbe36a8-dfd3-4ed8-bc4a-d169e8d1dadd)
 
-Box and whisker plots to compare country scores - select countries to compare
+### Box and whisker plots to compare country scores - select countries to be compared
 ![image](https://github.com/user-attachments/assets/131b1e68-4f1c-444e-aa4e-2d616baab470)
 
+### Box and whisker plots to compare staff and volunteer scores - select countries to include in graph
+![image](https://github.com/user-attachments/assets/dad49450-e55b-44b9-b665-c0437493e50e)
 
+## Combined box and whisker plots for key variables - select countries to include in graph
+![image](https://github.com/user-attachments/assets/90ea6728-77b0-4914-8ca5-46f9d43a17a6)
+
+## Combined violin plots for key variables - select countries to include in graph
+![image](https://github.com/user-attachments/assets/ca57bff7-8381-4cd2-9c03-f16c2c163a46)
+
+## Joint correlation plots
+![image](https://github.com/user-attachments/assets/959bc5e8-b012-4cee-bf3f-c420a2bb2ef7)
+![image](https://github.com/user-attachments/assets/05ccb289-55c2-4656-893e-6a8b1ea73049)
+![image](https://github.com/user-attachments/assets/e80f0205-b638-45e7-b2b5-b34b0947a75a)
+
+## Density plots
+![image](https://github.com/user-attachments/assets/4f9e3b57-2459-4620-a8c0-f3c43dac04a9)
+![image](https://github.com/user-attachments/assets/d9b9f448-a7ab-4fd0-b2bb-ba13802f3eda)
+
+## Team comparisons on selected variables
+![image](https://github.com/user-attachments/assets/480ad884-82e4-40bf-8c48-abf7e2bc5ad1)
 
 
 ## Team level analysis
