@@ -44,9 +44,9 @@ Moti survey data can be analyzed at three level: individual, team and country.
 
 ## Individual-level analysis
 
-This is the most granular level, where one observation (one row in the dataframe) is an individual respondent
-Code for individual analysis can be found in Individual.jpynb which reads Individual.csv as input (see above)
-Individual.jpynb can be run cell-by cell to create the desired graphs
+This is the most granular level, where one observation (one row in the dataframe) is an individual respondent.
+Code for individual analysis can be found in Individuals.jpynb which reads Individual.csv as input (see above)
+Individuals.jpynb can be run cell-by cell to create the desired graphs
 
 ### Heatmaps between two variables - user is prompted to choose x and y variables
 ![image](https://github.com/user-attachments/assets/05494db0-c847-4c6f-9f66-a9e36ccd04aa)
