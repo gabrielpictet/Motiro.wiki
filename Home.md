@@ -155,6 +155,16 @@ Sample output
 
 ### Country-specific correlations
 ![image](https://github.com/user-attachments/assets/502ddf75-3fa3-4491-afcd-98341592cfae)
-![image](https://github.com/user-attachments/assets/1cd650b8-2107-4db6-bed8-afe09cee862e)
+![image](https://github.com/user-attachments/assets/03c49dfb-c651-468c-9d30-0bd4dd97e223)
+![image](https://github.com/user-attachments/assets/c8b8e145-dbfc-45e9-96c2-db112c176906)
+
+### Country-specific correlation and odds ratio matrix
+![image](https://github.com/user-attachments/assets/ff6ae804-6ab2-42cf-bd7c-492b15832661)
+![image](https://github.com/user-attachments/assets/26757e0b-b730-483d-b2e2-cb2ed1a2934b)
+
+## Country, circle or team correlation network graphs based on SDT
+![image](https://github.com/user-attachments/assets/529bb8ca-8aa9-4ea2-9fcf-0fb2ac207f80)
+
+
 
 
