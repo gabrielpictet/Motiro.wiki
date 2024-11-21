@@ -1,8 +1,13 @@
 # Motiro (Moti) Data Processing
 
 ## Overview
+The Moti dataset is produced by the Motiro app, currently in use in the Red Cross Red Crescent to measure volunteer and staff motivation.
+The survey questionnaire and the graphical outputs on the app are based on self determination theory. The Moti dataset is therefore designed for the study of motivation 
 
-### Raw data files
+Raw data files can be obtained by writing to gabriel.pictet@ifrc.org
+They are made available to Red Cross Red Crescent entities and our academic partners for research purposes
+
+## Raw data files
 
 Two csv files contain Motiro standard Motivational survey (aka "Moti") respondent answers:
 > * answers-staff.csv
@@ -18,7 +23,7 @@ Both data files contain non-Latin scripts so they are first opened and saved in 
 
 Raw files should have no invalid or missing values (except for sex and age)
 
-### Prepare dataframes for analysis
+## Prepare dataframes for analysis
 
 Run DataPreparation.jpynb to create dataframes for analysis
 
@@ -34,7 +39,7 @@ DataPreparation.jpynb creates three dataframes:
 > * Team.csv where one row is a Team of respondents
 > * Country.csv where one row is a country - i.e a National Society
 
-## Data preparation
+### Data preparation
 
 ![Moti data processing](https://github.com/user-attachments/assets/18ee3759-a706-4748-a617-f26ac1a2280b)
 
