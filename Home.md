@@ -45,7 +45,9 @@ DataDescription.jpynb
 > * can be run cell-by cell to create the desired graphs
 > * creates the following graphs (sample)
 
+
 ## Distribution of respondents by position and country
+![Moti data description](https://github.com/user-attachments/assets/29fb9fa8-0476-450f-825d-63a99f8d5d0e)
 
 ![image](https://github.com/user-attachments/assets/ac87c630-067b-4062-9278-9f6e953356f1)
 
