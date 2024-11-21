@@ -46,7 +46,7 @@ DataPreparation.jpynb creates three dataframes:
 ![Moti data processing](https://github.com/user-attachments/assets/18ee3759-a706-4748-a617-f26ac1a2280b)
 
 # Data description
-An overview of the most current dataset is provided by running DataDescription.jpynb
+An overview of the dataset is provided by running DataDescription.jpynb
 
 DataDescription.jpynb
 > * reads Individual.csv
