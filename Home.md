@@ -40,10 +40,11 @@ DataPreparation.jpynb creates three dataframes:
 
 # Data description
 An overview of the most current dataset is provided by running DataDescription.jpynb
+
 DataDescription.jpynb
 > * reads Individual.csv
 > * can be run cell-by cell to create the desired graphs
-> * creates the following graphs (sample)
+> * creates the following graphs
 
 ![Moti data description](https://github.com/user-attachments/assets/29fb9fa8-0476-450f-825d-63a99f8d5d0e)
 
