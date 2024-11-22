@@ -11,7 +11,7 @@ All Motiro datasets are available for Red Cross Red Crescent entities and our ac
 
 Motiro is sponsored by the International Federation of Red Cross Red Crescent Societies (IFRC)
 The Motiro app is supported by Code Energy
-[Motiro](https:motiro.com)
+[Motiro](https://motiro.com/)
 
 ## Raw data files
 
