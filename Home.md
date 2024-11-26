@@ -4,11 +4,10 @@
 The Moti dataset is produced by the Motiro app, currently in use in the Red Cross Red Crescent to measure volunteer and staff motivation, engagement and well-being.
 The survey questionnaire and the graphical outputs on the app are based on self determination theory. The Moti dataset is therefore designed for the study of motivation among humanitarians, volunteers and employees alike.
 
-The raw data set does not contain any identifying information and is therefore fully anonymous.
+The raw datasets do not contain any identifying information and is therefore fully anonymous.
 
+Motiro datasets are available for Red Cross Red Crescent entities and our academic partners for research purposes.
 Raw data files can be obtained by writing to gabriel.pictet@ifrc.org
-
-Motiro datasets are available for Red Cross Red Crescent entities and our academic partners for research purposes
 
 [Motiro](https://motiro.com/) is sponsored by the International Federation of Red Cross Red Crescent Societies (IFRC).
 The Motiro app is supported by [Code Energy](https://code.energy/)
