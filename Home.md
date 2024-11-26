@@ -10,7 +10,7 @@ Raw data files can be obtained by writing to gabriel.pictet@ifrc.org
 
 Motiro datasets are available for Red Cross Red Crescent entities and our academic partners for research purposes
 
-[Motiro](https://motiro.com/) is sponsored by the International Federation of Red Cross Red Crescent Societies (IFRC)
+[Motiro](https://motiro.com/) is sponsored by the International Federation of Red Cross Red Crescent Societies (IFRC).
 The Motiro app is supported by [Code Energy](https://code.energy/)
 
 
